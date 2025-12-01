@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+div {
+  padding: 1rem;
+}
+
+input {
+  padding: 0.5rem;
+  width: 20rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  border: 2px #868080 solid;
+  margin-right: 1rem;
+}
+
+button {
+  background-color: green;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1rem;
+  color: white;
+  border-radius: 0.5rem;
+}
+
+.user-bubble {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bot-bubble {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.message {
+  background-color: #eae7e7;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.user-image,
+.bot-image {
+  width: 3.2rem;
+}
